@@ -35,8 +35,8 @@ A modern, desktop-based Student Information Management System built with Electro
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/student-ims.git
-   cd student-ims/frontend/Student-IMS-electron
+   git clone https://github.com/janhavinaidu/student-management.git
+   cd student-management/frontend/Student-IMS-electron
    ```
 
 2. **Install dependencies**
